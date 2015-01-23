@@ -38,8 +38,8 @@ Happened **Accepts** request with POST method.
 | "at" (mandatory)| string      | When the event happened, this is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. |
 | "os" (mandatory)| string      | Operative System used by the client `AND`, `IOS`, `WIN` |
 | "ver" (mandatory)| float       | Version of the OS used `2.1`, `4.1`, `9` |
-| "what" (mandatory)| string      | Function name called composed by class.function eg. `admob.setMainMenuBannerId` |
-| "value" (optional) | string | Optional is the value of the function called eg. `2` |
+| "what" (mandatory)| string      | This is the name of the event eg. vendorClass.function eg. `admob.setMainMenuBannerId` |
+| "value" (optional) | string | Optional could be the value of the function called eg. `2` |
  
 ## Authorization
 
@@ -122,6 +122,7 @@ Then add to the the request
 ## Debugging
 
 the root is /api/debug/smtg 
+
 
 ### Articles and tools 
 
